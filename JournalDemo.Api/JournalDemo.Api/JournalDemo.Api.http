@@ -1,0 +1,6 @@
+@JournalDemo.Api_HostAddress = http://localhost:5032
+
+GET {{JournalDemo.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
